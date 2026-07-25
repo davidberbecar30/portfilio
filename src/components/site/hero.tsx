@@ -5,9 +5,9 @@ import { LetterCascade } from "@/components/ui/letter-cascade"
 import { LINKS } from "@/data/content"
 
 const BOARD_ROWS = [
-  { label: "Currently", value: "Freelancing" },
+  { label: "Currently", value: "Full Stack Engineer at Software Vision" },
   { label: "Studying", value: "B.S. Computer Science — Babeș-Bolyai '27" },
-  { label: "Status", value: "Open to internships & junior roles" },
+  { label: "Status", value: "Open to junior roles" },
 ]
 
 const NAME_LETTER_CLASS =
@@ -51,7 +51,7 @@ export function Hero() {
               CS student at Babeș-Bolyai University building full-stack systems —
               from a production event-ticketing platform to a Git implementation
               written from scratch. Currently {" "}
-              <span className="text-foreground">Freelancing</span>.
+              <span className="text-foreground">Full Stack Engineer at Software Vision</span>.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-3">

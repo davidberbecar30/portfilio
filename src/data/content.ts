@@ -26,6 +26,17 @@ export interface Project {
 export const FEATURED_PROJECTS: Project[] = [
   {
     index: "01",
+    title: "LLM from Scratch",
+    tagline: "GPT built from first principles",
+    period: "JUL 2026",
+    description:
+      "A GPT-style language model written from the ground up in PyTorch — multi-head self-attention, transformer blocks, byte-pair tokenization and the full training loop, no high-level model libraries. Pretrained on raw text, then loaded with OpenAI's GPT-2 weights and finetuned twice: once as a spam classifier, once for instruction-following.",
+    stack: ["Python", "PyTorch", "Transformers", "Attention", "Finetuning", "Jupyter"],
+    repo: "https://github.com/davidberbecar30/LLM-from-scratch",
+    wide: true,
+  },
+  {
+    index: "02",
     title: "klr",
     tagline: "Git, rebuilt from scratch",
     period: "2026",
@@ -35,7 +46,7 @@ export const FEATURED_PROJECTS: Project[] = [
     repo: "https://github.com/davidberbecar30/klr---versioning-system",
   },
   {
-    index: "02",
+    index: "03",
     title: "FrontRow",
     tagline: "Event ticketing platform",
     period: "2025 — 2026",
@@ -46,7 +57,7 @@ export const FEATURED_PROJECTS: Project[] = [
     live: "https://front-row-frontend.vercel.app/",
   },
   {
-    index: "03",
+    index: "04",
     title: "Hotel Management System",
     tagline: "Booking REST API",
     period: "FEB — MAR 2026",
@@ -56,7 +67,7 @@ export const FEATURED_PROJECTS: Project[] = [
     sourceNote: "SOURCE ON REQUEST",
   },
   {
-    index: "04",
+    index: "05",
     title: "Matchmaking App",
     tagline: "WinUI 3 desktop platform",
     period: "JAN 2026",
@@ -66,7 +77,7 @@ export const FEATURED_PROJECTS: Project[] = [
     repo: "https://github.com/davidberbecar30/UBB-SE-2026-digital-cupids",
   },
   {
-    index: "05",
+    index: "06",
     title: "DeepDescent",
     tagline: "Roblox horror game",
     period: "2026",
@@ -149,7 +160,7 @@ export const SKILLS: { label: string; items: string[] }[] = [
   {
     label: "Frameworks & Tools",
     items: [
-      "Spring Boot", "Spring Security", "React", "Angular", "Node.js", "Express", "GraphQL",
+      "Spring Boot", "Spring Security", "React", "Angular", "Node.js", "Express", "GraphQL", "PyTorch",
       "WebSockets", "WinUI 3", "JPA / Hibernate", "Docker", "PostgreSQL", "MySQL",
       "Qt", "Jest", "Playwright", "JUnit / Mockito", "Git / GitHub",
     ],
@@ -165,10 +176,11 @@ export const SKILLS: { label: string; items: string[] }[] = [
 ]
 
 export const TICKER_ITEMS = [
-  "Open to internships & junior roles",
+  "Open to junior roles",
   "Java / Spring Boot",
   "React / Node.js",
   "Python",
+  "PyTorch / LLMs",
   "Docker",
   "PostgreSQL",
   "Cluj-Napoca, RO",
